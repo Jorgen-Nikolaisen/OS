@@ -1,0 +1,7 @@
+[package]
+name = "abi"
+version = "0.1.0"
+edition = "2021"
+description = "Niko OS kernel/user ABI: syscall numbers, error codes and shared structs"
+
+[dependencies]

@@ -1,0 +1,15 @@
+[package]
+name = "user_lib"
+version = "0.2.0"
+edition = "2021"
+description = "Niko OS user-space library and programs"
+
+[lib]
+path = "src/lib.rs"
+test = false
+bench = false
+
+[dependencies]
+abi = { path = "../abi" }
+vm = { path = "../labs/vm", default-features = false }
+sync = { path = "../labs/sync", default-features = false }

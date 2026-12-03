@@ -1,0 +1,5 @@
+# rustup reads this file: it uses the stable toolchain and installs the
+# RISC-V target automatically the first time you build.
+[toolchain]
+channel = "stable"
+targets = ["riscv64gc-unknown-none-elf"]

@@ -1,0 +1,17 @@
+[package]
+name = "sched"
+version = "0.1.0"
+edition = "2021"
+description = "Lab 1: CPU scheduling policies for Niko OS (+ a simulator to test them on the host)"
+
+[features]
+default = ["std"]
+# The simulator and its CLI need std; the kernel uses the crate without it.
+std = []
+
+[[bin]]
+name = "sched-sim"
+path = "src/bin/sched-sim.rs"
+required-features = ["std"]
+
+[dependencies]

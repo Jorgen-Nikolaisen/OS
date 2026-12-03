@@ -1,0 +1,25 @@
+[workspace]
+# kernel + user run on RISC-V (see .cargo/config.toml);
+# labs/* and mkfs are plain libraries/tools that also build and test on the host.
+members = [
+    "abi",
+    "kernel",
+    "user",
+    "labs/sched",
+    "labs/vm",
+    "labs/sync",
+    "labs/vsfs",
+    "mkfs",
+]
+default-members = ["kernel"]
+resolver = "2"
+
+[profile.dev]
+panic = "abort"
+# Unoptimised kernels are painfully slow under QEMU; level 1 keeps
+# debugging (gdb, backtraces) usable while running ~5x faster.
+opt-level = 1
+
+[profile.release]
+panic = "abort"
+debug = true

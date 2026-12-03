@@ -1,0 +1,13 @@
+# Everything built from the repository root targets the RISC-V machine by
+# default (kernel + user programs). The host-side crates in labs/ and mkfs/
+# override this in their own .cargo/config.toml, so `cd labs/sched && cargo test`
+# runs on your laptop. The Makefile passes explicit targets, so `make ...`
+# works from anywhere.
+[build]
+target = "riscv64gc-unknown-none-elf"
+
+[target.riscv64gc-unknown-none-elf]
+# Frame pointers give us readable kernel backtraces on panic.
+rustflags = ["-C", "force-frame-pointers=yes"]
+# `cargo run` boots the kernel in QEMU (see tools/qemu-runner.sh).
+runner = "tools/qemu-runner.sh"

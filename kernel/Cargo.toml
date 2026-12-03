@@ -1,0 +1,17 @@
+[package]
+name = "niko-os"
+version = "0.2.0"
+edition = "2021"
+description = "Niko OS kernel"
+
+[[bin]]
+name = "niko-os"
+path = "src/main.rs"
+test = false
+bench = false
+
+[dependencies]
+abi = { path = "../abi" }
+sched = { path = "../labs/sched", default-features = false }
+vm = { path = "../labs/vm", default-features = false }
+vsfs = { path = "../labs/vsfs", default-features = false }

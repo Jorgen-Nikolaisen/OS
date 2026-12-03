@@ -1,0 +1,12 @@
+[package]
+name = "vsfs"
+version = "0.1.0"
+edition = "2021"
+description = "Lab 4: the Very Simple File System used by Niko OS"
+
+[features]
+default = ["std"]
+std = []
+
+[dependencies]
+abi = { path = "../../abi" }

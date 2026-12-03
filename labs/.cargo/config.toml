@@ -1,0 +1,4 @@
+# Host-side crate: build and test for the machine you are sitting at.
+# (`host-tuple` needs Rust >= 1.90; use `make test-host` with older toolchains.)
+[build]
+target = "host-tuple"

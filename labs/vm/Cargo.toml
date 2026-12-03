@@ -1,0 +1,11 @@
+[package]
+name = "vm"
+version = "0.1.0"
+edition = "2021"
+description = "Lab 2: memory management policies (allocators, page replacement)"
+
+[features]
+default = ["std"]
+std = []
+
+[dependencies]

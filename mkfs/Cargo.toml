@@ -1,0 +1,9 @@
+[package]
+name = "mkfs"
+version = "0.1.0"
+edition = "2021"
+description = "Build a VSFS disk image for Niko OS (host tool)"
+
+[dependencies]
+vsfs = { path = "../labs/vsfs" }
+abi = { path = "../abi" }

@@ -1,0 +1,11 @@
+[package]
+name = "sync"
+version = "0.1.0"
+edition = "2021"
+description = "Lab 3: synchronization primitives over a futex interface"
+
+[features]
+default = ["std"]
+std = []
+
+[dependencies]
